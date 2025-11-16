@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "question": "Is it safe to donate blood?",
+    "answer": "Yes, donating blood is completely safe. We use sterile, disposable equipment for each donation, and our staff are trained professionals who follow strict safety protocols. The needle and blood bag used for your donation are new, sterile, and used only once."
+  },
+  {
+    "id": 2,
+    "question": "How many times can I donate blood?",
+    "answer": "Men can donate blood every 3 months, and women can donate every 4 months. This allows your body enough time to replenish the blood cells. Platelet donations can be made more frequently - up to 24 times a year."
+  },
+  {
+    "id": 3,
+    "question": "Will donating blood cause weakness?",
+    "answer": "Most people feel perfectly fine after donating blood. We recommend resting for 10-15 minutes after donation and drinking plenty of fluids. Your body replaces the fluid within 24 hours and red blood cells within 4-6 weeks. It's normal to feel a little tired, but significant weakness is uncommon."
+  },
+  {
+    "id": 4,
+    "question": "How long does the donation process take?",
+    "answer": "The actual blood donation takes about 8-10 minutes. With registration, health screening, and post-donation refreshments, the entire process typically takes 45-60 minutes. We value your time and strive to make the process as efficient as possible."
+  }
+]

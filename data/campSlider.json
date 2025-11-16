@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Community Health Center",
+    "description": "Join us at the Community Health Center for a crucial blood drive. Your donation here directly supports local hospitals and emergency services, making a tangible difference in our neighborhood.",
+    "imageUrl": "https://images.hindustantimes.com/img/2021/09/10/1600x900/bfb04ab4-126d-11ec-8f84-d3748427d977_1631302621025.jpg"
+  },
+  {
+    "id": 2,
+    "title": "City General Hospital",
+    "description": "Our regular blood drive at City General Hospital ensures a steady supply for patients undergoing surgery, cancer treatment, and trauma care. Every unit is vital for saving lives.",
+    "imageUrl": "https://gscbt.net/wp-content/uploads/2020/02/donation-camp.jpg"
+  },
+  {
+    "id": 3,
+    "title": "University Campus Event",
+    "description": "Students and faculty, unite! Donate blood at the University Campus. Your participation helps keep our community healthy and instills a lifelong habit of giving back.",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsMZxvYvw1_PQx3I1I3uexQylQ2gfvHbaxQVCX5s0G6mx6ZQ8qRP0ip3Iy4O3wJuNabxT6BcORqGIUTPnech1nU6yfL0QAxHFMACxbEt-g7EMrvgkxOf1bN8fmzc-Nz32YLJuWPAxTCaQQJQV8repmy8Tw6VFRGsp7RHXUTLsZ86NG7h1Z1xgxMdrK6A/s2301/3.Blood%20Donation%20Camp%20at%20Chandigarh%20University%202.JPG"
+  }
+]

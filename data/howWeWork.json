@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Partner Hospitals",
+    "icon": "FiBriefcase",
+    "description": "We collaborate with over 50 hospitals and healthcare centers across the region to ensure blood reaches those who need it most in a timely manner.",
+    "color": "red"
+  },
+  {
+    "id": 2,
+    "title": "Verified Donors",
+    "icon": "FiUserCheck",
+    "description": "Every donor on our platform undergoes a thorough screening process to ensure safety and eligibility. We maintain strict quality standards for all donations.",
+    "color": "blue"
+  },
+  {
+    "id": 3,
+    "title": "Security & Privacy",
+    "icon": "FiShield",
+    "description": "We prioritize the privacy and security of both donors and recipients. Personal information is only shared with explicit consent and following strict protocols.",
+    "color": "yellow"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Michael Thompson",
+    "role": "Regular Donor, 5 years",
+    "story": "I've been donating blood for 5 years now. Knowing that my small contribution can save lives gives me a sense of purpose. The process is simple and the staff are always so caring and professional.",
+    "imageUrl": "https://xsgames.co/randomusers/assets/avatars/male/74.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Sarah Johnson",
+    "role": "Blood Recipient",
+    "story": "After my surgery, I needed multiple blood transfusions. I'm forever grateful to the anonymous donors who gave me a second chance at life. Now I encourage everyone I know to donate regularly.",
+    "imageUrl": "https://xsgames.co/randomusers/assets/avatars/female/74.jpg"
+  },
+  {
+    "id": 3,
+    "name": "David Patel",
+    "role": "First-time Donor",
+    "story": "I was nervous at first, but the nurses were amazing. It was quick, painless, and they gave me cookies! It feels great to know I've helped someone in need.",
+    "imageUrl": "https://xsgames.co/randomusers/assets/avatars/male/78.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Rachel Evans",
+    "role": "Recipient's Mother",
+    "story": "My daughter's life was saved by a blood donation. There are no words to express my gratitude. To all the donors out there, you are true heroes in every sense of the word.",
+    "imageUrl": "https://xsgames.co/randomusers/assets/avatars/female/78.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Leo Williams",
+    "role": "Regular Donor, 2 years",
+    "story": "I donate platelets every few weeks. It takes a bit longer, but I know it's going directly to cancer patients. It's the most impactful thing I do.",
+    "imageUrl": "https://xsgames.co/randomusers/assets/avatars/male/76.jpg"
+  }
+]

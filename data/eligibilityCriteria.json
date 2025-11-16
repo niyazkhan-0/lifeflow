@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "text": "Age between 18 and 65 years"
+  },
+  {
+    "id": 2,
+    "text": "Minimum weight of 50kg (110 lbs)"
+  },
+  {
+    "id": 3,
+    "text": "No recent illnesses or infections"
+  },
+  {
+    "id": 4,
+    "text": "Not pregnant or breastfeeding"
+  },
+  {
+    "id": 5,
+    "text": "No recent tattoos or piercings (within 6 months)"
+  },
+  {
+    "id": 6,
+    "text": "Hemoglobin level above 12.5 g/dL"
+  }
+]
