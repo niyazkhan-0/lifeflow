@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import sliderData from '../../../data/campSlider.json'; 
+import React, { useState, useEffect, useCallback } from 'react';
+import sliderData from '../../../data/campSlider.json'; // Adjust path
 import { FiArrowLeft, FiArrowRight } from 'react-icons/fi';
 
 export const CampHeroSlider = () => {
@@ -7,16 +7,16 @@ export const CampHeroSlider = () => {
   const [isPaused, setIsPaused] = useState(false); 
   const slideCount = sliderData.length;
 
- 
+  
   const [touchStartX, setTouchStartX] = useState(null);
   const [touchDiff, setTouchDiff] = useState(0);
 
   
-  const nextSlide = React.useCallback(() => {
+  const nextSlide = useCallback(() => {
     setCurrentSlide((prev) => (prev === slideCount - 1 ? 0 : prev + 1));
   }, [slideCount]);
 
-  const prevSlide = React.useCallback(() => {
+  const prevSlide = useCallback(() => {
     setCurrentSlide((prev) => (prev === 0 ? slideCount - 1 : prev - 1));
   }, [slideCount]);
 
@@ -74,7 +74,9 @@ export const CampHeroSlider = () => {
 
   return (
     <div
-      className="relative w-full h-[340px] md:h-[440px] lg:h-[540px] overflow-hidden"
+      // --- THIS IS THE FIX ---
+      // Increased mobile height from h-[400px] to h-[500px]
+      className="relative w-full h-[500px] md:h-[500px] lg:h-[600px] overflow-hidden" 
       
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
@@ -103,19 +105,28 @@ export const CampHeroSlider = () => {
               onError={(e) => { e.target.onerror = null; e.target.src = "https://placehold.co/1920x1080/333/666?text=Image+Not+Found"; }}
             />
             
-            <div className="absolute inset-0 bg-black/60" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-black/10" />
 
             
             <div className="relative z-10 h-full flex flex-col justify-center items-start max-w-7xl mx-auto px-6 lg:px-8">
-              <div className="max-w-2xl">
+              <div className="max-w-2xl drop-shadow-md">
 
                 
-                <p className="text-red-500 dark:text-red-400 font-semibold text-lg md:text-xl mb-4">
+                <p className="
+                  text-gray-200 
+                  font-bold text-sm md:text-base 
+                  uppercase tracking-wider mb-4
+                ">
                   {slide.title}
                 </p>
 
                 
-                <h1 className="text-white text-xl md:text-2xl lg:text-3xl font-bold leading-tight">
+                <h1 className="
+                  text-white 
+                  text-3xl sm:text-4xl lg:text-5xl 
+                  font-extrabold leading-tight 
+                  break-words
+                ">
                   {slide.description}
                 </h1>
               </div>
@@ -124,7 +135,7 @@ export const CampHeroSlider = () => {
         ))}
       </div>
 
-      
+      {/* --- Controls --- */}
       <button
         onClick={prevSlide}
         className="

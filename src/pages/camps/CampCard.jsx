@@ -117,9 +117,9 @@ export const CampCard = ({ camp, category, user }) => {
               flex items-center justify-center min-w-[120px]
               ${
                 !user
-                  ? 'bg-gray-400 dark:bg-gray-600 text-gray-800 dark:text-gray-300 cursor-not-allowed'
+                  ? 'bg-green-300 dark:bg-green-800 text-green-900 dark:text-gray-300 cursor-not-allowed'
                   : isRegistered
-                  ? 'bg-green-600 hover:bg-green-700 text-white' 
+                  ? 'bg-blue-300 hover:bg-blue-400 text-blue-900' 
                   : 'bg-red-600 hover:bg-red-700 text-white' 
               }
               ${loading ? 'opacity-70' : ''}
